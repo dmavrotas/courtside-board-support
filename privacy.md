@@ -16,6 +16,6 @@ Courtside Board does not collect, store on any server, share or sell any persona
 
 If this policy changes, the new version will be published here with a new date.
 
-Questions: [dmavrotas@hotmail.com](mailto:dmavrotas@hotmail.com)
+Questions: dmavrotas[at]hotmail[dot]com
 
 [Support](index.md)
