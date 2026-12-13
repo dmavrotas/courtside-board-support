@@ -2,7 +2,7 @@
 
 Courtside Board is a basketball play designer for iPad.
 
-**Contact:** [dmavrotas@hotmail.com](mailto:dmavrotas@hotmail.com)
+**Contact:** dmavrotas[at]hotmail[dot]com
 
 ## Common questions
 
